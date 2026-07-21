@@ -1,0 +1,38 @@
+{
+  "scope": "finite clean-room mechanism certificates; not a universal-theorem proof",
+  "claim_1_definition_and_claim_2_no_harm": {
+    "definition_exact": true,
+    "chosen_index": 1,
+    "chosen_rho_min": 0.6,
+    "no_harm": true,
+    "negative_control_rejects_without_f0": true
+  },
+  "claim_3_two_group_axioms": {
+    "selected_index": 500,
+    "equal_relative_improvement": true,
+    "pareto_optimal": true,
+    "scale_invariant": true,
+    "symmetric": true,
+    "individual_monotonicity_cell": true,
+    "absolute_scale_control_changes_solution": true
+  },
+  "claim_4_multi_group_leximin": {
+    "selected_index": 2,
+    "leximin_breaks_maximin_tie": true,
+    "pareto_optimal": true,
+    "scale_invariant": true,
+    "permutation_invariant": true
+  },
+  "claim_5_finite_sample_rate": {
+    "rate_constant_spread": 0.0,
+    "minimum_hoeffding_coverage": 0.9966,
+    "maximum_wrong_on_n_coverage": 0.0,
+    "source_rate_control_passes": true,
+    "wrong_on_n_control_rejected": true
+  },
+  "claim_6_table_one": {
+    "only_m2_ri_has_joint_po_si_im": true,
+    "joint_rows": 1
+  },
+  "passed": true
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "title": "Repro - Maximin Relative Improvement",
+  "emoji": "🎯",
+  "space_id": null,
+  "paper": null,
+  "tags": [],
+  "updated_at": "2026-07-21T10:12:52+00:00",
+  "root": {
+    "slug": "index",
+    "title": "Repro - Maximin Relative Improvement",
+    "file": "pages/index.md",
+    "children": [
+      {
+        "slug": "methods",
+        "title": "Methods",
+        "file": "pages/methods/page.md",
+        "children": []
+      },
+      {
+        "slug": "claim-1-2",
+        "title": "Claim 1-2",
+        "file": "pages/claim-1-2/page.md",
+        "children": []
+      },
+      {
+        "slug": "claim-3-4",
+        "title": "Claim 3-4",
+        "file": "pages/claim-3-4/page.md",
+        "children": []
+      },
+      {
+        "slug": "claim-5-6",
+        "title": "Claim 5-6",
+        "file": "pages/claim-5-6/page.md",
+        "children": []
+      },
+      {
+        "slug": "full-acs",
+        "title": "Full ACS",
+        "file": "pages/full-acs/page.md",
+        "children": []
+      },
+      {
+        "slug": "negative-controls",
+        "title": "Negative controls",
+        "file": "pages/negative-controls/page.md",
+        "children": []
+      },
+      {
+        "slug": "conclusion",
+        "title": "Conclusion",
+        "file": "pages/conclusion/page.md",
+        "children": []
+      }
+    ]
+  },
+  "agent_view_tokens": 1249,
+  "revision": "1784628772233105475"
+}

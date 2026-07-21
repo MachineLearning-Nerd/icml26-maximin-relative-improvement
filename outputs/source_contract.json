@@ -1,0 +1,17 @@
+{
+  "source_archive": "/tmp/9KOJdlFH82_source_20260721.tar",
+  "source_sha256": "bbed4ff1c1adea761d5d64f0450ceb45515463d030e312c93c1ae0cff30a7376",
+  "anchors_present": [
+    "acs_protocol",
+    "axiom_table",
+    "definition",
+    "multi_group",
+    "no_harm",
+    "no_harm_proof",
+    "rate",
+    "rate_proof",
+    "two_group"
+  ],
+  "released_executable_or_tabular_artifacts": [],
+  "passed": true
+}

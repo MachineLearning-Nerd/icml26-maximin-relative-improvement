@@ -1,0 +1,5 @@
+numpy>=2.0,<3
+pandas>=2.2,<3
+folktables>=0.0.12,<0.1
+scikit-learn>=1.5,<2
+trackio>=0.18,<1
