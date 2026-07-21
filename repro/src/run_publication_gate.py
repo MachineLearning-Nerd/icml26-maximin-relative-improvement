@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import hashlib
 import json
+import subprocess
+import sys
 from pathlib import Path
 
 import pandas as pd
@@ -21,6 +23,14 @@ def digest(path: Path) -> str:
 
 
 def main() -> None:
+    tests = subprocess.run(
+        [sys.executable, "-m", "unittest", "repro.tests.test_theory", "-v"],
+        check=False,
+        text=True,
+        capture_output=True,
+    )
+    if tests.returncode:
+        raise SystemExit(f"unit-test gate failed:\n{tests.stdout}\n{tests.stderr}")
     source = load("source_contract.json")
     theory = load("theory_verdict.json")
     readback = load("acs_readback_verdict.json")
@@ -38,14 +48,17 @@ def main() -> None:
         and bool(result["mmri_no_harm"].all())
     )
     verdict = {
+        "paper": "9KOJdlFH82",
         "source_contract_passed": source["passed"],
         "finite_claim_certificates_passed": theory["passed"],
         "literal_acs_scope_passed": literal_scope,
         "independent_acs_readback_passed": readback["passed"],
         "acs_result_sha256": digest(results_path),
         "expected_claims": 6,
+        "tests_passed": True,
     }
     verdict["passed"] = bool(all(value for key, value in verdict.items() if key.endswith("_passed")))
+    verdict["publication_gate_passed"] = verdict["passed"]
     Path("outputs/publication_gate.json").write_text(json.dumps(verdict, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(verdict, indent=2))
     if not verdict["passed"]:

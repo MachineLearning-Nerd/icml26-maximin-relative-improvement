@@ -1,9 +1,12 @@
 {
+  "paper": "9KOJdlFH82",
   "source_contract_passed": true,
   "finite_claim_certificates_passed": true,
   "literal_acs_scope_passed": true,
   "independent_acs_readback_passed": true,
   "acs_result_sha256": "9c2842f5fb0d7f42121f91782e469fdfa3becf530efd5ea52d16ea1c4bbd0426",
   "expected_claims": 6,
-  "passed": true
+  "tests_passed": true,
+  "passed": true,
+  "publication_gate_passed": true
 }

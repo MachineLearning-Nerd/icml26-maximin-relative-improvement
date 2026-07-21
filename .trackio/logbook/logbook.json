@@ -5,7 +5,7 @@
   "space_id": null,
   "paper": null,
   "tags": [],
-  "updated_at": "2026-07-21T10:12:52+00:00",
+  "updated_at": "2026-07-21T10:14:20+00:00",
   "root": {
     "slug": "index",
     "title": "Repro - Maximin Relative Improvement",
@@ -55,6 +55,6 @@
       }
     ]
   },
-  "agent_view_tokens": 1249,
-  "revision": "1784628772233105475"
+  "agent_view_tokens": 1421,
+  "revision": "1784628860564042291"
 }
