@@ -7,7 +7,7 @@
 - Purpose prefixes: `baseline/*` and `release/*`
 - Reachable commit identity: `MachineLearning-Nerd`
   <MachineLearning-Nerd@users.noreply.github.com>
-- Legacy ref to remove: `master`
+- Legacy ref removed: `master`
 
 ## Mapping
 
@@ -18,6 +18,7 @@
 | `release/full-protocol-gate` | `0259bba` plus the audit commit | Full theory, ACS, readback, unit-test, and publication-gate evidence |
 
 The historical `master` name is retained in this table for provenance only.
-After migration, the remote must have exactly the three final branches, default
+The 2026-08-14 migration was verified against the GitHub API and
+`git ls-remote`: the remote has exactly the three final branches, default
 `main`, no `master` ref, and only `MachineLearning-Nerd` as a reachable author
 and committer identity.
