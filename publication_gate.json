@@ -1,0 +1,59 @@
+{
+  "schema_version": 2,
+  "paper_identifier": "9KOJdlFH82",
+  "paper_title": "Maximin Relative Improvement: Fair Learning as a Bargaining Problem",
+  "authors": [
+    "Jiwoo Han",
+    "Moulinath Banerjee",
+    "Yuekai Sun"
+  ],
+  "venue": "ICML 2026",
+  "arxiv": "2602.04155v2",
+  "audited_source_sha256": "bbed4ff1c1adea761d5d64f0450ceb45515463d030e312c93c1ae0cff30a7376",
+  "recorded_run": {
+    "source": "outputs/publication_gate.json",
+    "runtime_seconds": 344.4954586029053,
+    "backend": "local-cpu",
+    "acs_configurations": 400,
+    "acs_frontier_models": 4000400,
+    "independent_readback_max_rho_error": 7.87405696200949e-11
+  },
+  "evidence_release_gate": "PASSED",
+  "overall_status": "VERIFIED_SCOPED",
+  "strict_paper_claim_gate": "NOT_READY",
+  "recorded_claim_checks_passed": 6,
+  "recorded_claim_checks_total": 6,
+  "unit_tests_passed": 5,
+  "claims": {
+    "claim_1_definition": "VERIFIED_SCOPED_FINITE_IDENTITY",
+    "claim_2_no_harm": "VERIFIED_SCOPED_EMPIRICAL",
+    "claim_3_two_group_axioms": "VERIFIED_SCOPED_FINITE_CERTIFICATE",
+    "claim_4_multi_group_axioms": "VERIFIED_SCOPED_FINITE_CERTIFICATE",
+    "claim_5_rate": "VERIFIED_SCOPED_CONDITIONAL",
+    "claim_6_table_one": "VERIFIED_SCOPED_LITERAL_AUDIT"
+  },
+  "publication": {
+    "status": "AWAITING_JUDGE",
+    "score_increase_claimed": false,
+    "forecast": null
+  },
+  "repository": {
+    "owner": "MachineLearning-Nerd",
+    "original_name": "icml26-repro-9KOJdlFH82-maximin-relative-improvement",
+    "target_name": "icml26-maximin-relative-improvement",
+    "default_branch": "main"
+  },
+  "branch_policy": {
+    "expected_public_branch_count": 3,
+    "final_branches": [
+      "main",
+      "baseline/initial-clean-room",
+      "release/full-protocol-gate"
+    ],
+    "legacy_refs_absent": [
+      "master"
+    ],
+    "cleanup_status": "PENDING",
+    "remote_legacy_refs_absent": false
+  }
+}

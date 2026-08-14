@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "title": "Repro - Maximin Relative Improvement",
+  "title": "Repro - Maximin Relative Improvement (Scoped Audit)",
   "emoji": "🎯",
   "space_id": null,
   "paper": null,
   "tags": [],
-  "updated_at": "2026-07-21T10:14:20+00:00",
+  "updated_at": "2026-08-14T00:00:00+00:00",
   "root": {
     "slug": "index",
     "title": "Repro - Maximin Relative Improvement",
@@ -19,19 +19,19 @@
       },
       {
         "slug": "claim-1-2",
-        "title": "Claim 1-2",
+        "title": "Claim 1-2 (scoped)",
         "file": "pages/claim-1-2/page.md",
         "children": []
       },
       {
         "slug": "claim-3-4",
-        "title": "Claim 3-4",
+        "title": "Claim 3-4 (scoped)",
         "file": "pages/claim-3-4/page.md",
         "children": []
       },
       {
         "slug": "claim-5-6",
-        "title": "Claim 5-6",
+        "title": "Claim 5-6 (scoped)",
         "file": "pages/claim-5-6/page.md",
         "children": []
       },

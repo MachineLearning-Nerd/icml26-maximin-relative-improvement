@@ -5,7 +5,10 @@
 <!-- trackio-cell
 {"type": "markdown", "id": "cell_fd0fe1427b3c", "created_at": "2026-07-21T10:12:10+00:00", "title": "Definition and no-harm"}
 -->
-C1 is an exact ratio check. C2 uses the feasible-baseline argument and a full 400-configuration ACS check; a missing-baseline negative control is rejected.
+C1 is a finite exact-identity certificate. C2 combines the feasible-baseline
+mechanism with a full 400-configuration ACS check; a missing-baseline negative
+control is rejected. These are scoped certificates and empirical checks, not a
+replacement for Theorem 4.1's universal proof.
 
 
 ---

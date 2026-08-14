@@ -93,7 +93,12 @@ if __name__ == "__main__":
 -->
 ## Outcome
 
-All six anchored claims pass the local, source-pinned publication gate. The primary source has no released code or data snapshot; the artifact therefore separates finite clean-room mechanism certificates from a full written-protocol ACS execution. The latter covers 400 configurations and 4,000,400 fitted models, with an independent direct-residual readback error below 8e-11.
+All six anchored claims pass the local, source-pinned publication gate at the
+declared scope. The primary source has no released code or data snapshot; the
+artifact therefore separates finite clean-room mechanism certificates from a
+full written-protocol ACS execution. The latter covers 400 configurations and
+4,000,400 fitted models, with an independent direct-residual readback error
+below `8e-11`. The result is `VERIFIED_SCOPED`, not a universal theorem proof.
 
 ## Scope & cost
 
@@ -110,9 +115,11 @@ All six anchored claims pass the local, source-pinned publication gate. The prim
 <!-- trackio-cell
 {"type": "markdown", "id": "cell_58c842f4527f", "created_at": "2026-07-21T10:14:19+00:00", "title": "Readiness marker"}
 -->
-FULL_GATE_READY: 9KOJdlFH82
+FULL_GATE_READY: 9KOJdlFH82 (scoped evidence release)
 
-The complete source, finite-certificate, literal full-ACS, independent-readback, unit-test, hygiene, and local-publication gates pass. Shared drain owns all Hugging Face publication.
+The complete source, finite-certificate, literal full-ACS, independent-readback,
+unit-test, hygiene, and local-publication gates pass. No external score is
+claimed, and strict paper-level proof/recovery remains `NOT_READY`.
 
 
 ---

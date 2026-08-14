@@ -1,31 +1,27 @@
 # Claim map
 
-All six anchored claims are source-pinned to arXiv `2602.04155v2` (archive
-SHA-256 `bbed4ff1c1adea761d5d64f0450ceb45515463d030e312c93c1ae0cff30a7376`).
+All six claims are pinned to arXiv `2602.04155v2`, whose e-print SHA-256 is
+`bbed4ff1c1adea761d5d64f0450ceb45515463d030e312c93c1ae0cff30a7376`.
 
-| Claim | Primary-source anchor | Clean-room evidence | Scope boundary |
-|---|---|---|---|
-| C1 definition | Eq. (1), Sec. 2 | Direct numerator/denominator certificate | Finite arithmetic check; definition is exact. |
-| C2 no harm | Thm. 4.1 + appendix proof | Feasible-baseline certificate; 400 full ACS selected models | Universal theorem remains the source proof; empirical check is a full protocol instance. |
-| C3 two groups | Prop. 4.2 | Compact 1,001-point frontier: equal RI, PO, SI, symmetry, IM cell | Finite mechanism test, not an independent proof of the imported KS theorem. |
-| C4 more groups | Prop. 4.4 | Three-group leximin tie-break, PO, SI, permutation cell | Finite mechanism test, not an independent proof of the imported bargaining theorem. |
-| C5 rate | Thm. 5.4 + appendix proof | 5,000-trial bounded finite-class Hoeffding audit across n=100..6,400; incorrect O(1/n) control rejected | The source theorem is conditional on its concentration/gap assumptions; no finite experiment proves it universally. |
-| C6 table | Table 1 | Literal PO/SI/IM symbol audit | Checks the table's stated comparison, not the cited literature independently. |
+| Claim | Primary-source anchor | Scoped status | Producer and evidence | Boundary |
+| --- | --- | --- | --- | --- |
+| C1 definition | Eq. (1), Sec. 2 | `VERIFIED_SCOPED_FINITE_IDENTITY` | `verify_theory.py::definition_and_no_harm` | Exact finite arithmetic identity; not a theorem needing empirical proof |
+| C2 no harm | Theorem 4.1 and Appendix B.2 | `VERIFIED_SCOPED_EMPIRICAL` | `definition_and_no_harm` plus `run_acs_protocol.py::fit_frontier` | Universal result remains conditional on baseline feasibility and the written proof |
+| C3 two groups | Proposition 4.2 | `VERIFIED_SCOPED_FINITE_CERTIFICATE` | `verify_theory.py::two_group_axioms` | One 1,001-point frontier and explicit transformation/control cells, not an independent proof |
+| C4 more than two groups | Proposition 4.4 | `VERIFIED_SCOPED_FINITE_CERTIFICATE` | `verify_theory.py::multi_group_leximin` | One three-group leximin construction, not all feasible risk sets |
+| C5 rate | Theorem 5.4 and Appendix B.3 | `VERIFIED_SCOPED_CONDITIONAL` | `verify_theory.py::finite_sample_rate` | Finite bounded-class Hoeffding instance supports the premise/mechanism; it does not prove the universal theorem |
+| C6 comparison table | Table 1 | `VERIFIED_SCOPED_LITERAL_AUDIT` | `verify_theory.py::table_one` | Audits the stated symbols; it does not independently re-prove cited literature |
 
 ## Full ACS protocol
 
-The separate empirical reproduction uses the literal source scale: 2018 ACS
-one-year person microdata, 50 states, two partitions, four source feature sets,
-and 10,001 equally spaced weights: **400 configurations / 4,000,400 fitted
-frontier models**. The completed run took 344.50 seconds on local CPU and
-reported no-harm for all 400 MMRI selections.
+`run_acs_protocol.py` follows the written experiment: 2018 ACS one-year
+person data, all 50 states, sex and race partitions, four feature sets, and a
+10,001-point weight sweep. The recorded run contains 400 configurations and
+4,000,400 fitted frontier models. `verify_acs_readback.py` independently
+reconstructs every selected model with weighted `lstsq`; its maximum recorded
+relative-improvement error is `7.87405696200949e-11`.
 
-`verify_acs_readback.py` independently reconstructs every selected model using
-weighted `lstsq` and direct row-level residuals. Its maximum relative-
-improvement disagreement from the Gram-matrix sweep is `7.87405696200949e-11`;
-all 400 direct refits also meet no harm.
-
-The source's missing package/data revision and code mean these results are a
-faithful clean-room execution of the written protocol, not byte-for-byte
-replication of unavailable author outputs. The source's illustrative numerical
-gap ratios are therefore reported only as approximate qualitative comparators.
+The source does not release executable code, a data snapshot, package/cache
+revision, numerical solver details, or seeds. The result is therefore a
+source-faithful clean-room execution of the written protocol, not a claim of
+byte-for-byte parity with hidden author outputs.
